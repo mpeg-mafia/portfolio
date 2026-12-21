@@ -22,10 +22,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const WORKS_DATA = [
     {
       id: 1,
-      title: "商店街のお花屋さん HP",
+      title: "sample1",
       category: "web",
       categoryLabel: "Web",
-      year: "2007年12月",
+      year: "2026年12月",
       thumbClass: "thumb-web1",
       thumbText: "FLOWER\nSHOP ★",
       summary: "淡い水色と花柄モチーフで仕上げたトップページ。",
@@ -33,10 +33,10 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     {
       id: 2,
-      title: "喫茶店「こもれび」公式サイト",
+      title: "sample2",
       category: "web",
       categoryLabel: "Web",
-      year: "2007年10月",
+      year: "2026年12月",
       thumbClass: "thumb-web2",
       thumbText: "CAFE\nKOMOREBI",
       summary: "オレンジ系のあたたかい雰囲気のメニュー紹介サイト。",
@@ -44,10 +44,10 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     {
       id: 3,
-      title: "相互リンク用ミニバナー詰め合わせ",
+      title: "sample3",
       category: "banner",
       categoryLabel: "バナー",
-      year: "2007年09月",
+      year: "2026年12月",
       thumbClass: "thumb-banner",
       thumbText: "200×40\nBANNER",
       summary: "パステル系のドット・ストライプ柄バナー10点セット。",
@@ -55,10 +55,10 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     {
       id: 4,
-      title: "文字キラキラ＆時計スクリプト",
+      title: "sample4",
       category: "script",
       categoryLabel: "JS",
-      year: "2007年08月",
+      year: "2026年12月",
       thumbClass: "thumb-script",
       thumbText: "JS SCRIPT\n★CLOCK★",
       summary: "今このページでも動いている軽量JavaScriptです。",
@@ -223,15 +223,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const DEFAULT_POSTS = [
     {
       id: 2,
-      name: "みか☆",
-      date: "2007/12/10 21:14",
-      body: "通りすがりです！水色のデザインとっても可愛いですね♪また遊びに来ます。"
+      name: "dummy1",
+      date: "2026/12/21 14:57",
+      body: "通りすがりです！また遊びに来ます。"
     },
     {
       id: 1,
-      name: "ケンジ",
-      date: "2007/11/19 14:32",
-      body: "開設おめでとうございます！4800Hitのキリ番ニアミスでした…残念！"
+      name: "dummy2",
+      date: "2026/12/21 14:58",
+      body: "サイト開設おめでとうございます！"
     }
   ];
 
